@@ -1,0 +1,11 @@
+{
+    "scenario_name": "blank",
+    "map_name": {
+        "city": {
+            "country": "zz",
+            "city": "oneshot"
+        },
+        "map": "map_shorouk_small"
+    },
+    "people": []
+}

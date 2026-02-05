@@ -1,0 +1,11 @@
+{
+  "scenario_name": "trip-estimate",
+  "origin": "شارع الاكاديميه",
+  "destination": "طريق الحريه",
+  "mode": "Drive",
+  "departure_hour": 8,
+  "estimate": {
+    "distance": "114.3724m",
+    "duration": "12.8s"
+  }
+}

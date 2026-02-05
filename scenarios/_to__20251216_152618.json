@@ -1,0 +1,26 @@
+{
+  "scenario_name": "trip-estimate",
+  "people": [
+    {
+      "trips": [
+        {
+          "departure": "08:00:00",
+          "origin": {
+            "Position": {
+              "longitude": 31.3004641,
+              "latitude": 29.9057705
+            }
+          },
+          "destination": {
+            "Position": {
+              "longitude": 31.6107939,
+              "latitude": 30.1164664
+            }
+          },
+          "mode": "Drive",
+          "purpose": "Work"
+        }
+      ]
+    }
+  ]
+}

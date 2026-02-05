@@ -1,0 +1,22 @@
+{
+  "trips": [
+    {
+      "departure": 0,
+      "origin": {
+        "TripEndpoint": {
+          "SuddenlyAppear": {
+            "lane": 32,
+            "dist_along": 0
+          }
+        }
+      },
+      "destination": {
+        "TripEndpoint": {
+          "Border": 1160
+        }
+      },
+      "mode": "Drive",
+      "purpose": "Work"
+    }
+  ]
+}

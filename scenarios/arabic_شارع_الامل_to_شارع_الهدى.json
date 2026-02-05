@@ -1,0 +1,25 @@
+{
+  "trips": [
+    {
+      "departure": 32400,
+      "origin": {
+        "TripEndpoint": {
+          "SuddenlyAppear": {
+            "lane": 65,
+            "dist_along": 0
+          }
+        }
+      },
+      "destination": {
+        "TripEndpoint": {
+          "SuddenlyAppear": {
+            "lane": 32,
+            "dist_along": 0
+          }
+        }
+      },
+      "mode": "Drive",
+      "purpose": "PersonalBusiness"
+    }
+  ]
+}

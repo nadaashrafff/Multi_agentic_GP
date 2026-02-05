@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CityGPT - El Shorouk Traffic Intelligence</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Cosmic Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                        <path d="M2 17l10 5 10-5" />
+                        <path d="M2 12l10 5 10-5" />
+                    </svg>
+                    <h1>CityGPT</h1>
+                    <span class="beta-badge">Multi-Agent AI</span>
+                </div>
+                <div class="header-status">
+                    <div class="status-indicator" id="statusIndicator">
+                        <span class="status-dot"></span>
+                        <span class="status-text">System Online</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Workspace -->
+        <div class="main-content">
+            <!-- Chat Interface -->
+            <div class="chat-container">
+                <div class="chat-messages" id="chatMessages">
+                    <!-- Welcome Experience -->
+                    <div class="message bot-message welcome-message">
+                        <div class="message-avatar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                                <path d="M2 17l10 5 10-5" />
+                            </svg>
+                        </div>
+                        <div class="message-content">
+                            <div class="message-header">
+                                <span class="message-author">ORCHESTRATOR</span>
+                                <span class="message-time">v2.1</span>
+                            </div>
+                            <div class="message-text">
+                                <h3>🎯 Welcome to CityGPT</h3>
+                                <p>Your premium gateway to <strong>El Shorouk City</strong> traffic simulation. My
+                                    agents are ready to plan, geocode, and simulate your requests.</p>
+
+                                <div class="info-grid">
+                                    <div class="info-card">
+                                        <span class="icon">🗺️</span>
+                                        <div>
+                                            <strong>170 Streets</strong>
+                                            <p>Verified Shorouk Data</p>
+                                        </div>
+                                    </div>
+                                    <div class="info-card">
+                                        <span class="icon">🤖</span>
+                                        <div>
+                                            <strong>LangGraph</strong>
+                                            <p>Agentic Orchestration</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="street-suggestions">
+                                    <p><strong>🏙️ Verified El Shorouk Streets:</strong></p>
+                                    <div class="street-chips">
+                                        <span class="chip" onclick="fillInput('شارع أم كلثوم الي طريق السادات')">شارع أم
+                                            كلثوم</span>
+                                        <span class="chip" onclick="fillInput('طريق الجامعة الي طريق الشروق')">طريق
+                                            الجامعة</span>
+                                        <span class="chip" onclick="fillInput('شارع أحمد عرابى الي شارع السادات')">شارع
+                                            أحمد عرابى</span>
+                                        <span class="chip" onclick="fillInput('طريق البارون الي طريق الواحه')">طريق
+                                            البارون</span>
+                                        <span class="chip" onclick="fillInput('شارع الأشجار الي طريق السادات')">شارع
+                                            الأشجار</span>
+                                    </div>
+                                </div>
+
+                                <p><strong>💡 Try a multi-agent simulation request:</strong></p>
+                                <ul class="example-prompts">
+                                    <li class="prompt-item" onclick="fillInput('شارع أم كلثوم الي طريق السادات')">
+                                        <span class="prompt-icon">✦</span>
+                                        "شارع أم كلثوم الي طريق السادات"
+                                    </li>
+                                    <li class="prompt-item" onclick="fillInput('طريق الجامعة to طريق الشروق by walk')">
+                                        <span class="prompt-icon">✦</span>
+                                        "طريق الجامعة to طريق الشروق by walk"
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Input Interface -->
+                <div class="chat-input-container">
+                    <form class="chat-input-form" id="chatForm">
+                        <div class="input-wrapper">
+                            <textarea class="chat-input" id="userInput"
+                                placeholder="Command the agents (e.g., 'شارع أم كلثوم الي طريق السادات')..." rows="1"
+                                required></textarea>
+                            <button type="submit" class="send-btn" id="sendBtn">
+                                <span>Execute</span>
+                                <svg class="send-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <path d="M22 2L11 13" />
+                                    <path d="M22 2L15 22l-4-9-9-4 20-7z" />
+                                </svg>
+                            </button>
+                        </div>
+                    </form>
+                    <div class="input-hint">
+                        <kbd>Enter</kbd> to execute • <kbd>Shift + Enter</kbd> for new line
+                    </div>
+                </div>
+            </div>
+
+            <!-- Intelligence Panel -->
+            <div class="scenario-panel modern" id="scenarioPanel">
+                <div class="panel-header">
+                    <h2>✦ System Intelligence</h2>
+                </div>
+                <div class="panel-content" id="panelContent">
+                    <div class="empty-state">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                            <path d="M14 2v6h6" />
+                            <path d="M16 13H8M16 17H8M10 9H8" />
+                        </svg>
+                        <p>Awaiting Command</p>
+                        <span>Agent outputs will appear here</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function fillInput(text) {
+            const input = document.getElementById('userInput');
+            input.value = text;
+            input.focus();
+            // Trigger autoResize
+            input.dispatchEvent(new Event('input'));
+        }
+    </script>
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+
+</html>

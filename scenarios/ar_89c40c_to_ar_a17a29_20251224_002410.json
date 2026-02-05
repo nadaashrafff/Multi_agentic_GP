@@ -1,0 +1,30 @@
+{
+  "scenario_name": "trip-estimate",
+  "people": [
+    {
+      "trips": [
+        {
+          "departure": "08:00:00",
+          "origin": {
+            "TripEndpoint": {
+              "SuddenlyAppear": {
+                "lane": 226,
+                "dist": "0m"
+              }
+            }
+          },
+          "destination": {
+            "TripEndpoint": {
+              "SuddenlyAppear": {
+                "lane": 171,
+                "dist": "0m"
+              }
+            }
+          },
+          "mode": "Walk",
+          "purpose": "Work"
+        }
+      ]
+    }
+  ]
+}

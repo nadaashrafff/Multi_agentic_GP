@@ -1,0 +1,23 @@
+# Cairo Traffic Simulation - Python Dependencies
+
+# Core dependencies
+osmnx>=1.9.0
+geopy>=2.4.0
+requests>=2.31.0
+
+# LangGraph and LLM dependencies
+langgraph>=0.0.50
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langchain-anthropic>=0.1.0
+langchain-groq>=0.1.0
+langchain-community>=0.0.20
+langchain-ollama>=0.2.0
+langchain-google-genai>=2.0.0
+google-generativeai>=0.3.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+flask
+flask-cors

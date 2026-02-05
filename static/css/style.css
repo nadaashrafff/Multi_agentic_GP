@@ -1,0 +1,480 @@
+/* CityGPT - Cosmic Glassmorphism UI */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+:root {
+    /* Cosmic Palette */
+    --deep-space: #050505;
+    --void-black: #0a0a0c;
+    --stellar-blue: #2563eb;
+    --electric-cyan: #0ea5e9;
+    --emerald-neon: #10b981;
+    --gold-flare: #f59e0b;
+    --ruby-pulse: #ef4444;
+    
+    /* UI Refinement */
+    --glass-bg: rgba(15, 15, 20, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.08);
+    --glass-accent: rgba(37, 99, 235, 0.15);
+    
+    --text-pure: #ffffff;
+    --text-dim: #94a3b8;
+    --text-glow: rgba(255, 255, 255, 0.9);
+    
+    --radius-premium: 1.25rem;
+    --shadow-stellar: 0 0 20px rgba(37, 99, 235, 0.2);
+    
+    --font-primary: 'Outfit', sans-serif;
+}
+
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-primary);
+    background: radial-gradient(circle at top right, #1e1e2d, #050505);
+    color: var(--text-pure);
+    height: 100vh;
+    overflow: hidden;
+    line-height: 1.6;
+}
+
+/* Background Animation */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('https://www.transparenttextures.com/patterns/stardust.png');
+    opacity: 0.1;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.container {
+    position: relative;
+    z-index: 1;
+    max-width: 1440px;
+    margin: 0 auto;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header Refinement */
+.header {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--glass-border);
+    padding: 1.25rem 2rem;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo-icon {
+    width: 36px;
+    height: 36px;
+    color: var(--electric-cyan);
+    filter: drop-shadow(0 0 8px var(--stellar-blue));
+}
+
+.logo h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    background: linear-gradient(to right, #ffffff, var(--electric-cyan));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.beta-badge {
+    background: linear-gradient(135deg, var(--emerald-neon), #065f46);
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.4rem 0.8rem;
+    border-radius: 2rem;
+    text-transform: uppercase;
+    box-shadow: 0 0 15px rgba(16, 185, 129, 0.4);
+}
+
+.status-indicator {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 0.6rem 1.2rem;
+    border-radius: 2rem;
+    border: 1px solid var(--glass-border);
+}
+
+.status-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--emerald-neon);
+    box-shadow: 0 0 12px var(--emerald-neon);
+    animation: pulseGlow 2s infinite;
+}
+
+@keyframes pulseGlow {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.6; transform: scale(1.2); }
+}
+
+/* Main Layout */
+.main-content {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 1.5rem;
+    padding: 1.5rem;
+    overflow: hidden;
+}
+
+/* Chat Area */
+.chat-container {
+    background: var(--glass-bg);
+    backdrop-filter: blur(16px);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-premium);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+.chat-messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Scrollbar Customization */
+.chat-messages::-webkit-scrollbar {
+    width: 6px;
+}
+.chat-messages::-webkit-scrollbar-thumb {
+    background: var(--glass-border);
+    border-radius: 10px;
+}
+
+/* Message Bubbles */
+.message {
+    display: flex;
+    gap: 1.25rem;
+    max-width: 85%;
+    animation: messageEntry 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes messageEntry {
+    from { opacity: 0; transform: translateY(20px) scale(0.98); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.user-message {
+    align-self: flex-end;
+    flex-direction: row-reverse;
+}
+
+.message-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border: 1px solid var(--glass-border);
+}
+
+.bot-message .message-avatar {
+    background: linear-gradient(135deg, var(--stellar-blue), var(--void-black));
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.3);
+}
+
+.user-message .message-avatar {
+    background: linear-gradient(135deg, var(--electric-cyan), var(--stellar-blue));
+    box-shadow: 0 5px 15px rgba(14, 165, 233, 0.3);
+}
+
+.message-avatar svg {
+    width: 22px;
+    height: 22px;
+    color: white;
+}
+
+.message-content {
+    flex: 1;
+}
+
+.message-header {
+    margin-bottom: 0.4rem;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 0.5rem;
+}
+
+.message-author {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-dim);
+}
+
+.message-text {
+    padding: 1.25rem 1.5rem;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--glass-border);
+    color: var(--text-glow);
+    font-size: 1rem;
+    position: relative;
+}
+
+.bot-message .message-text {
+    border-top-left-radius: 4px;
+}
+
+.user-message .message-text {
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.1), rgba(14, 165, 233, 0.05));
+    border-color: rgba(37, 99, 235, 0.3);
+    border-top-right-radius: 4px;
+}
+
+/* Welcome UI Refinement */
+.welcome-message .message-text {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: var(--glass-border);
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.info-card {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 1.25rem;
+    border-radius: 16px;
+    border: 1px solid var(--glass-border);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    transition: all 0.3s ease;
+}
+
+.info-card:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: var(--electric-cyan);
+    transform: translateY(-2px);
+}
+
+.info-card .icon {
+    font-size: 1.75rem;
+}
+
+.info-card strong {
+    display: block;
+    color: var(--text-pure);
+    font-size: 0.95rem;
+}
+
+.info-card p {
+    color: var(--text-dim);
+    font-size: 0.8rem;
+}
+
+/* Street Chips Overlay */
+.street-suggestions {
+    background: rgba(245, 158, 11, 0.05);
+    border: 1px solid rgba(245, 158, 11, 0.2);
+    padding: 1rem;
+    margin: 1.5rem 0;
+    border-radius: 16px;
+}
+
+.chip {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--glass-border);
+    color: var(--text-pure);
+    padding: 0.5rem 1rem;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.chip:hover {
+    background: var(--stellar-blue);
+    border-color: var(--electric-cyan);
+    transform: scale(1.05);
+}
+
+/* Input Section */
+.chat-input-container {
+    padding: 1.5rem 2rem;
+    background: rgba(0, 0, 0, 0.2);
+    border-top: 1px solid var(--glass-border);
+}
+
+.input-wrapper {
+    display: flex;
+    gap: 1rem;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    padding: 0.6rem 0.8rem 0.6rem 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.input-wrapper:focus-within {
+    border-color: var(--stellar-blue);
+    box-shadow: 0 0 20px rgba(37, 99, 235, 0.15);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.chat-input {
+    flex: 1;
+    background: transparent !important;
+    border: none !important;
+    color: white !important;
+    font-size: 1.05rem;
+    outline: none !important;
+    padding: 0.8rem 0;
+    resize: none;
+    max-height: 120px;
+}
+
+.send-btn {
+    background: linear-gradient(135deg, var(--stellar-blue), var(--electric-cyan));
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    transition: all 0.3s ease;
+}
+
+.send-btn:hover:not(:disabled) {
+    transform: scale(1.05);
+    filter: brightness(1.2);
+    box-shadow: 0 0 25px rgba(37, 99, 235, 0.4);
+}
+
+.send-btn:disabled {
+    opacity: 0.3;
+    filter: grayscale(1);
+    cursor: not-allowed;
+}
+
+/* Scenario Panel - Cosmic Style */
+.scenario-panel.modern {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-premium);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.panel-header {
+    padding: 1.25rem;
+    background: rgba(255, 255, 255, 0.02);
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.panel-header h2 {
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-dim);
+}
+
+.scenario-info {
+    padding: 1.25rem;
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: 12px;
+    margin: 1rem;
+}
+
+.json-viewer {
+    background: #000 !important;
+    padding: 1.25rem;
+    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+    font-size: 0.8rem;
+    color: var(--emerald-neon) !important;
+}
+
+.download-btn {
+    background: transparent;
+    border: 1px solid var(--emerald-neon);
+    color: var(--emerald-neon);
+    margin: 1rem;
+    padding: 1rem;
+    border-radius: 12px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.download-btn:hover {
+    background: var(--emerald-neon);
+    color: black;
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.3);
+}
+
+/* Agent Progress Bar (New Feature) */
+.agent-progress {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+}
+
+.agent-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--glass-border);
+}
+
+.agent-dot.active {
+    background: var(--electric-cyan);
+    box-shadow: 0 0 8px var(--electric-cyan);
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0.3; }
+}
+
+/* Loading Dots Adaptation */
+.loading-dot {
+    background: var(--electric-cyan);
+    box-shadow: 0 0 8px var(--electric-cyan);
+}

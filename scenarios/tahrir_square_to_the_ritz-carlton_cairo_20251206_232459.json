@@ -1,0 +1,21 @@
+{
+  "trips": [
+    {
+      "departure": 50400,
+      "origin": {
+        "Position": {
+          "longitude": 31.2357457,
+          "latitude": 30.0443934
+        }
+      },
+      "destination": {
+        "Position": {
+          "longitude": 31.2323645,
+          "latitude": 30.0458564
+        }
+      },
+      "mode": "Drive",
+      "purpose": "Work"
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "total_streets": 22,
+  "streets": {
+    "طريق الشهداء": {
+      "arabic": "طريق الشهداء",
+      "english": "Al Shohda Road",
+      "variations": [
+        "الشهداء",
+        "Al Shohda Road",
+        "طريق الشهداء"
+      ],
+      "osm_id": "677648097",
+      "highway_type": "secondary"
+    },
+    "طريق الحريه": {
+      "arabic": "طريق الحريه",
+      "english": "Al Horeya Road",
+      "variations": [
+        "طريق الحريه",
+        "الحريه",
+        "Al Horeya Road"
+      ],
+      "osm_id": "147606080",
+      "highway_type": "tertiary"
+    },
+    "طريق احمد عرابى": {
+      "arabic": "طريق احمد عرابى",
+      "english": "Ahmed Orabi Road",
+      "variations": [
+        "طريق احمد عرابى",
+        "Ahmed Orabi Road",
+        "احمد عرابى"
+      ],
+      "osm_id": "147606095",
+      "highway_type": "tertiary"
+    },
+    "شارع الاشجار": {
+      "arabic": "شارع الاشجار",
+      "english": "Al Ashgar Street",
+      "variations": [
+        "Al Ashgar Street",
+        "شارع الاشجار",
+        "الاشجار",
+        "Al Ashgar"
+      ],
+      "osm_id": "147739107",
+      "highway_type": "tertiary"
+    },
+    "طريق الشروق": {
+      "arabic": "طريق الشروق",
+      "english": "Al Sherouq Road",
+      "variations": [
+        "طريق الشروق",
+        "Al Sherouq Road",
+        "الشروق"
+      ],
+      "osm_id": "678693160",
+      "highway_type": "tertiary"
+    },
+    "شارع حلب": {
+      "arabic": "شارع حلب",
+      "english": "Halab Street",
+      "variations": [
+        "Halab Street",
+        "شارع حلب",
+        "حلب",
+        "Halab"
+      ],
+      "osm_id": "147739522",
+      "highway_type": "tertiary"
+    },
+    "شارع الاكاديميه": {
+      "arabic": "شارع الاكاديميه",
+      "english": "Al Academia Street",
+      "variations": [
+        "الاكاديميه",
+        "Al Academia",
+        "شارع الاكاديميه",
+        "Al Academia Street"
+      ],
+      "osm_id": "147739624",
+      "highway_type": "tertiary"
+    },
+    "شارع المروة": {
+      "arabic": "شارع المروة",
+      "english": "Al Marwa Street",
+      "variations": [
+        "شارع المروة",
+        "المروة",
+        "Al Marwa Street",
+        "Al Marwa"
+      ],
+      "osm_id": "771273349",
+      "highway_type": "residential"
+    },
+    "شارع الكوثر": {
+      "arabic": "شارع الكوثر",
+      "english": "Al Kawthar Street",
+      "variations": [
+        "شارع الكوثر",
+        "Al Kawthar",
+        "Al Kawthar Street",
+        "الكوثر"
+      ],
+      "osm_id": "676570509",
+      "highway_type": "residential"
+    },
+    "شارع الاهرام": {
+      "arabic": "شارع الاهرام",
+      "english": "Al Ahram Street",
+      "variations": [
+        "شارع الاهرام",
+        "Al Ahram",
+        "الاهرام",
+        "Al Ahram Street"
+      ],
+      "osm_id": "650713660",
+      "highway_type": "residential"
+    },
+    "كوبرى طلعت مصطفى": {
+      "arabic": "كوبرى طلعت مصطفى",
+      "english": "Talaat Moustafa Bridge",
+      "variations": [
+        "كوبرى طلعت مصطفى",
+        "Talaat Moustafa Bridge"
+      ],
+      "osm_id": "532825459",
+      "highway_type": "secondary"
+    },
+    "طريق القاهرة, السويس": {
+      "arabic": "طريق القاهرة, السويس",
+      "english": "Cairo, Suez Road",
+      "variations": [
+        "طريق القاهرة, السويس",
+        "Cairo, Suez Road",
+        "القاهرة, السويس"
+      ],
+      "osm_id": "882265440",
+      "highway_type": "trunk"
+    },
+    "شارع النزهة": {
+      "arabic": "شارع النزهة",
+      "english": "Al Nozha Street",
+      "variations": [
+        "Al Nozha",
+        "شارع النزهة",
+        "Al Nozha Street",
+        "النزهة"
+      ],
+      "osm_id": "670305273",
+      "highway_type": "residential"
+    },
+    "شارع الهدى": {
+      "arabic": "شارع الهدى",
+      "english": "Al Hoda Street",
+      "variations": [
+        "Al Hoda Street",
+        "الهدى",
+        "Al Hoda",
+        "شارع الهدى"
+      ],
+      "osm_id": "1233809654",
+      "highway_type": "residential"
+    },
+    "شارع الصفا": {
+      "arabic": "شارع الصفا",
+      "english": "Al Safa Street",
+      "variations": [
+        "الصفا",
+        "شارع الصفا",
+        "Al Safa",
+        "Al Safa Street"
+      ],
+      "osm_id": "676543876",
+      "highway_type": "residential"
+    },
+    "شارع الامل": {
+      "arabic": "شارع الامل",
+      "english": "Al Amal Street",
+      "variations": [
+        "Al Amal",
+        "شارع الامل",
+        "الامل",
+        "Al Amal Street"
+      ],
+      "osm_id": "676570511",
+      "highway_type": "residential"
+    },
+    "شارع محمد لطيف": {
+      "arabic": "شارع محمد لطيف",
+      "english": "Mohamed Latif Street",
+      "variations": [
+        "Mohamed Latif",
+        "شارع محمد لطيف",
+        "Mohamed Latif Street",
+        "محمد لطيف"
+      ],
+      "osm_id": "678664644",
+      "highway_type": "residential"
+    },
+    "شارع الربوه": {
+      "arabic": "شارع الربوه",
+      "english": "Al Rabwah Street",
+      "variations": [
+        "شارع الربوه",
+        "الربوه",
+        "Al Rabwah Street",
+        "Al Rabwah"
+      ],
+      "osm_id": "678693163",
+      "highway_type": "tertiary"
+    },
+    "شارع دبي": {
+      "arabic": "شارع دبي",
+      "english": "Dubi Street",
+      "variations": [
+        "دبي",
+        "Dubi",
+        "Dubi Street",
+        "شارع دبي"
+      ],
+      "osm_id": "730232558",
+      "highway_type": "residential"
+    },
+    "شارع الاسمراء": {
+      "arabic": "شارع الاسمراء",
+      "english": "Al Asmra' Street",
+      "variations": [
+        "شارع الاسمراء",
+        "Al Asmra'",
+        "Al Asmra' Street",
+        "الاسمراء"
+      ],
+      "osm_id": "730276123",
+      "highway_type": "residential"
+    },
+    "شارع سعد مأمون": {
+      "arabic": "شارع سعد مأمون",
+      "english": "Saad Ma'moun Street",
+      "variations": [
+        "شارع سعد مأمون",
+        "Saad Ma'moun",
+        "Saad Ma'moun Street",
+        "سعد مأمون"
+      ],
+      "osm_id": "771946663",
+      "highway_type": "residential"
+    },
+    "شارع الهجرة": {
+      "arabic": "شارع الهجرة",
+      "english": "Al Hegra Street",
+      "variations": [
+        "شارع الهجرة",
+        "الهجرة",
+        "Al Hegra",
+        "Al Hegra Street"
+      ],
+      "osm_id": "771070921",
+      "highway_type": "residential"
+    }
+  }
+}

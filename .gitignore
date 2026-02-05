@@ -1,0 +1,45 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+ENV/
+
+# A/B Street - archived old source
+archive/old_abstreet_src/
+
+# abstreet_ahmed - ignore most files except essentials
+abstreet_ahmed/target/debug/
+abstreet_ahmed/target/tmp/
+abstreet_ahmed/.git/
+abstreet_ahmed/Cargo.lock
+abstreet_ahmed/**/*.log
+abstreet_ahmed/**/*.profdata
+
+# Keep these abstreet_ahmed files (don't ignore):
+# - target/release/headless (binary)
+# - data/system/zz/oneshot/ (map data)
+# - src/ (source code for reference)
+# - Cargo.toml (build config)
+
+# OSM data
+data/input/eg/cairo.osm
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
